@@ -38,6 +38,13 @@ interface Reel {
 
 const REELS: Reel[] = [
   {
+    title: 'Mamu ki Shadi ka Jora — Kids Angrakha',
+    url: 'https://www.facebook.com/reel/1142166198621136/',
+    embedUrl:
+      'https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1142166198621136%2F&show_text=false&width=500',
+    platform: 'facebook',
+  },
+  {
     title: 'Pink Perfection — Kurti Reel',
     url: 'https://www.facebook.com/reel/1173873741755743/',
     embedUrl:
