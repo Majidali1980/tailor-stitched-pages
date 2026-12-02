@@ -71,8 +71,8 @@ const OnlineTailorKarachi = () => {
       geo: { '@type': 'GeoCoordinates', latitude: STUDIO.lat, longitude: STUDIO.lng },
       openingHoursSpecification: [{
         '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '10:00',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '11:00',
         closes: '21:00',
       }],
     },
@@ -168,7 +168,7 @@ const OnlineTailorKarachi = () => {
               </a>
               <span className="flex items-center justify-center gap-2">
                 <Clock className="h-4 w-4 text-gold shrink-0" aria-hidden="true" />
-                Open daily, 10:00 AM – 9:00 PM
+                Open Monday to Saturday, 11:00 AM – 9:00 PM
               </span>
             </address>
           </div>
