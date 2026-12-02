@@ -7,7 +7,6 @@ import { supabase } from '@/integrations/supabase/client';
 import { fbTrack } from '@/lib/metaPixel';
 import emailjs from 'emailjs-com';
 import { Phone, Mail, Facebook, Instagram, MapPin, Star, ExternalLink } from 'lucide-react';
-import VisitorCounter from './VisitorCounter';
 
 const Contact = () => {
   const { toast } = useToast();
@@ -136,11 +135,18 @@ const Contact = () => {
                     <Phone className="h-4 w-4" /> +92 307 0125273
                   </a>
                 </div>
+
+                <div>
+                  <h4 className="text-lg font-playfair font-semibold text-white mb-2">Email</h4>
+                  <a href="mailto:alimajid03021980@gmail.com" className="font-montserrat text-gold flex items-center gap-2">
+                    <Mail className="h-4 w-4" /> alimajid03021980@gmail.com
+                  </a>
+                </div>
                 
                 <div>
                   <h4 className="text-lg font-playfair font-semibold text-white mb-2">Follow Us</h4>
                   <div className="flex gap-4">
-                    <a href="https://www.facebook.com/profile.php?id=100067160730050" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-light transition-colors">
+                    <a href="https://www.facebook.com/profile.php?id=434165573823609" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-light transition-colors">
                       <Facebook className="h-6 w-6" />
                     </a>
                     <a href="https://www.instagram.com/matailor1994/" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-light transition-colors">
@@ -197,10 +203,6 @@ const Contact = () => {
                 </p>
               </div>
 
-              {/* Visitor Counter placed below Pick & Drop Service */}
-              <div className="mt-6">
-                <VisitorCounter />
-              </div>
             </div>
           </div>
           
