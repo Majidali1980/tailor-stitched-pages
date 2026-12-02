@@ -130,8 +130,8 @@ const Index = () => {
     "areaServed": SERVICE_AREAS.map((name) => ({ "@type": "Place", "name": `${name}, Karachi` })),
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "10:00",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "11:00",
       "closes": "21:00"
     }],
     "priceRange": "$$",
