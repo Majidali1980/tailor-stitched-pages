@@ -14,7 +14,6 @@ const HeroCarousel = lazyWithRetry(() => import('@/components/HeroCarousel'), 'H
 const HomepageCarousel = lazyWithRetry(() => import('@/components/HomepageCarousel'), 'HomepageCarousel');
 const NotificationBar = lazyWithRetry(() => import('@/components/NotificationBar'), 'NotificationBar');
 const LatestDesignsCarousel = lazyWithRetry(() => import('@/components/LatestDesignsCarousel'), 'LatestDesignsCarousel');
-const NewDesignsCarousel = lazyWithRetry(() => import('@/components/NewDesignsCarousel'), 'NewDesignsCarousel');
 const ReelsSection = lazyWithRetry(() => import('@/components/ReelsSection'), 'ReelsSection');
 
 const HeroSectionServices = lazyWithRetry(() => import('@/components/HeroSectionServices').then(m => ({ default: m.HeroSectionServices })), 'HeroSectionServices');
@@ -137,7 +136,7 @@ const Index = () => {
     }],
     "priceRange": "$$",
     "image": "https://matailor.lovable.app/logo.png",
-    "sameAs": ["https://www.facebook.com/matailor", "https://www.instagram.com/matailor"],
+    "sameAs": ["https://www.facebook.com/profile.php?id=434165573823609", "https://www.instagram.com/matailor1994"],
     "makesOffer": SERVICE_LIST.map((name) => ({
       "@type": "Offer",
       "itemOffered": { "@type": "Service", "name": name, "areaServed": { "@type": "City", "name": "Karachi" } }
@@ -182,7 +181,6 @@ const Index = () => {
           <DigitalServicesBanner variant="compact" />
           <BentoShowcase />
           <HeroCarousel />
-          <NewDesignsCarousel />
           <ReelsSection />
           {orderedKeys.map((key) => {
             const Comp = SECTION_COMPONENTS[key];
@@ -194,7 +192,6 @@ const Index = () => {
               </Fragment>
             );
           })}
-          <DigitalServicesBanner />
           {/* Brand promotion banner — links to portfolio */}
           <section className="w-full py-6">
             <div className="w-full px-4 sm:px-6 lg:px-10">
