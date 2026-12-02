@@ -65,9 +65,9 @@ const Blog = () => {
 
   const categories = ['all', ...new Set(blogPosts.map(post => post.category).filter(Boolean))];
 
-  const filteredPosts = selectedCategory === 'all' 
-    ? blogPosts 
-    : blogPosts.filter(post => post.category === selectedCategory);
+  const filteredPosts = selectedCategory === 'all'
+    ? blogPosts.filter(post => !post.is_featured)
+    : blogPosts.filter(post => post.category === selectedCategory && !post.is_featured);
 
   const featuredPosts = blogPosts.filter(post => post.is_featured);
 
