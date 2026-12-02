@@ -68,7 +68,7 @@ const SocialMediaFeed = () => {
             <div className="facebook-feed">
               <div 
                 className="fb-page" 
-                data-href="https://www.facebook.com/profile.php?id=100067160730050"
+                data-href="https://www.facebook.com/profile.php?id=434165573823609"
                 data-tabs="timeline"
                 data-width="400"
                 data-height="500"
@@ -78,10 +78,10 @@ const SocialMediaFeed = () => {
                 data-show-facepile="true"
               >
                 <blockquote 
-                  cite="https://www.facebook.com/profile.php?id=100067160730050" 
+                  cite="https://www.facebook.com/profile.php?id=434165573823609" 
                   className="fb-xfbml-parse-ignore"
                 >
-                  <a href="https://www.facebook.com/profile.php?id=100067160730050" className="text-gold hover:text-gold-light transition-colors">
+                  <a href="https://www.facebook.com/profile.php?id=434165573823609" className="text-gold hover:text-gold-light transition-colors">
                     Visit our Facebook Page
                   </a>
                 </blockquote>
