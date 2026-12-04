@@ -8,6 +8,7 @@ import { ArrowRight, MapPin, Phone, Clock, Scissors, Ruler, Truck } from 'lucide
 import { serviceLandingPages } from '@/data/serviceLandingPages';
 import { supabase } from '@/integrations/supabase/client';
 import { STUDIO, KARACHI_AREAS, SITE_URL } from '@/data/karachiAreas';
+import { imageLicenseFields } from '@/lib/imageLicense';
 
 const FAQS = [
   {
@@ -241,6 +242,7 @@ const Services = () => {
           name: e.imageAlt || e.name,
           description: e.intro || e.name,
           creditText: 'Ma Tailor',
+          ...imageLicenseFields(),
         },
       }),
     })),
