@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Check, ArrowRight } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { imageLicenseFields } from '@/lib/imageLicense';
 
 export interface FaqItem { q: string; a: string }
 export interface InternalLink { label: string; to: string; description?: string }
@@ -83,10 +84,7 @@ const SeoLandingPage = ({
           description: i.caption || i.alt || serviceName,
           caption: i.caption || undefined,
           creditText: 'Ma Tailor',
-          creator: { '@type': 'Organization', name: 'Ma Tailor' },
-          copyrightNotice: '© Ma Tailor',
-          license: url,
-          acquireLicensePage: url,
+          ...imageLicenseFields(),
         })),
       }
     : null;
