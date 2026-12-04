@@ -28,6 +28,7 @@ const BlogSeoAudit = lazy(() => import("./pages/BlogSeoAudit"));
 const AIDesignStudio = lazy(() => import("./pages/AIDesignStudio"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const TermsOfUse = lazy(() => import("./pages/TermsOfUse"));
+const License = lazy(() => import("./pages/License"));
 const Career = lazy(() => import("./pages/Career"));
 const Services = lazy(() => import("./pages/Services"));
 const ServiceLanding = lazy(() => import("./pages/ServiceLanding"));
@@ -96,6 +97,7 @@ const App = () => (
               <Route path="/ai-design-studio" element={<AIDesignStudio />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
               <Route path="/terms-of-use" element={<TermsOfUse />} />
+              <Route path="/license" element={<License />} />
               <Route path="/career" element={<Career />} />
               <Route path="/services" element={<Services />} />
               <Route path="/services/:slug" element={<ServiceLanding />} />
