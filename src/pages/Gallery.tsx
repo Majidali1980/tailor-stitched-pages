@@ -4,6 +4,7 @@ import DynamicGallery from '@/components/DynamicGallery';
 import Footer from '@/components/Footer';
 import { Helmet } from 'react-helmet-async';
 import { supabase } from '@/integrations/supabase/client';
+import { imageLicenseFields } from '@/lib/imageLicense';
 
 type GalleryRow = {
   image_url: string;
@@ -56,11 +57,8 @@ const GalleryPage = () => {
         keywords: kw,
         representativeOfPage: false,
         creditText: 'Ma Tailor',
-        creator: { '@type': 'Organization', name: 'Ma Tailor' },
         author: { '@type': 'Organization', name: 'Ma Tailor' },
-        copyrightNotice: '© Ma Tailor',
-        license: pageUrl,
-        acquireLicensePage: pageUrl,
+        ...imageLicenseFields(),
       };
     }),
   };
