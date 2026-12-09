@@ -11,6 +11,7 @@ const ContactPage = () => {
     "name": "Ma Tailor",
     "description": "Contact Ma Tailor for online stitching and tailoring services in Pakistan",
     "telephone": "+92-307-0125273",
+    "email": "alimajid03021980@gmail.com",
     "url": "https://matailor.lovable.app",
     "address": {
       "@type": "PostalAddress",
