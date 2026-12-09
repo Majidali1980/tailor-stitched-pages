@@ -72,7 +72,7 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-playfair font-bold text-gold mb-4">Business Hours</h3>
             <ul className="space-y-2 mb-6">
-              <li className="font-montserrat text-gray-400">Monday - Saturday: 11:00 AM - 9:00 PM</li>
+              <li className="font-montserrat text-gray-400">Monday - Saturday: 10:00 AM - 8:00 PM</li>
               <li className="font-montserrat text-gray-400">Closed on Sunday</li>
             </ul>
             <div className="mb-6">
