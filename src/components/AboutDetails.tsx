@@ -75,7 +75,7 @@ const AboutDetails: React.FC<AboutDetailsProps> = ({ open, onClose }) => {
           <div className="pt-4">
             <h3 className="text-xl font-playfair font-bold text-gold mb-4">Visit Our Studio</h3>
             <p className="text-gray-300">
-              Our studio is in Mahmoodabad, Karachi, open Monday to Saturday, 11:00 AM to 9:00 PM. Home pickup and delivery is available across Karachi, and stitched orders ship worldwide to the USA, UK, Canada, UAE and Australia. WhatsApp us on +92 307 0125273 for a stitching quote or to book a fitting.
+              Our studio is in Mahmoodabad, Karachi, open Monday to Saturday, 10:00 AM to 8:00 PM. Home pickup and delivery is available across Karachi, and stitched orders ship worldwide to the USA, UK, Canada, UAE and Australia. WhatsApp us on +92 307 0125273 for a stitching quote or to book a fitting.
             </p>
           </div>
 
