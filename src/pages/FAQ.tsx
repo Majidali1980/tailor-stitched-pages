@@ -60,7 +60,7 @@ const categories: FaqCategory[] = [
       { q: "How long does stitching take?", a: "Everyday wear takes 7–10 days, formal wear 10–14 days, and bridal wear 3–4 weeks. Timelines depend on the design and embroidery work, and we confirm your delivery date before starting." },
       { q: "Do you deliver outside Karachi and worldwide?", a: "Yes. We deliver across Pakistan and ship worldwide to the USA, UK, Canada, UAE and Australia by tracked courier. Home pickup is available from our Mahmoodabad studio in Karachi." },
       { q: "How is my order packed for delivery?", a: "Each outfit is pressed, wrapped in muslin, and packed flat so embroidery and pleats stay safe. Bridal pieces travel in a rigid box with the embroidery facing up." },
-      { q: "What are your working hours?", a: "Our studio is open Monday to Saturday, 11:00 AM to 9:00 PM. You can message us on WhatsApp anytime and we will reply during working hours." },
+      { q: "What are your working hours?", a: "Our studio is open Monday to Saturday, 10:00 AM to 8:00 PM. You can message us on WhatsApp anytime and we will reply during working hours." },
     ],
   },
   {
@@ -69,7 +69,7 @@ const categories: FaqCategory[] = [
       { q: "What if my dress doesn't fit perfectly on delivery?", a: "Tell us at the first fitting and we will adjust it — sleeve length, waist, hem and other fit corrections are included until you are happy with the fit." },
       { q: "Do you offer alterations after delivery?", a: "Yes. Minor alterations for fit are available after delivery, and we can also restyle or resize outfits later at a discounted rate." },
       { q: "Can I change my design after ordering?", a: "Small changes are possible before cutting begins. Once the fabric is cut, major design changes may not be possible — so message us as early as you can." },
-      { q: "How can I contact MA Tailor?", a: "WhatsApp us on +92 307 0125273, use the contact form on this website, or visit our studio in Mahmoodabad, Karachi (Monday to Saturday, 11:00 AM to 9:00 PM)." },
+      { q: "How can I contact MA Tailor?", a: "WhatsApp us on +92 307 0125273, use the contact form on this website, or visit our studio in Mahmoodabad, Karachi (Monday to Saturday, 10:00 AM to 8:00 PM)." },
     ],
   },
 ];
