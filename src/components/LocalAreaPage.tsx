@@ -35,7 +35,7 @@ const areaFaqs = (area: KarachiArea) => [
   },
   {
     q: 'What are your charges and timings?',
-    a: `Prices depend on the garment, cut and finishing, so we quote on request — send a picture on WhatsApp at ${STUDIO.phoneDisplay} for an exact quote. The studio is open Monday to Saturday, 11:00 AM to 9:00 PM.`,
+    a: `Prices depend on the garment, cut and finishing, so we quote on request — send a picture on WhatsApp at ${STUDIO.phoneDisplay} for an exact quote. The studio is open Monday to Saturday, 10:00 AM to 8:00 PM.`,
   },
 ];
 
@@ -211,7 +211,7 @@ const LocalAreaPage = ({ area }: Props) => {
                 </div>
                 <div className="flex gap-3">
                   <Clock className="h-5 w-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
-                  <span>Monday – Saturday, 11:00 AM – 9:00 PM</span>
+                  <span>Monday – Saturday, 10:00 AM – 8:00 PM</span>
                 </div>
                 <div className="flex gap-3">
                   <Truck className="h-5 w-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
