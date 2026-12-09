@@ -37,7 +37,7 @@ const About = () => {
             </p>
 
             <p className="text-lg font-montserrat text-gray-300 mb-8">
-              From our studio in Mahmoodabad, Karachi, we serve clients across DHA, PECHS Block 6, Falcon Complex, Clifton, Gulshan-e-Iqbal and North Nazimabad — and ship stitched orders worldwide to the USA, UK, Canada, UAE and Australia. Every order includes home pickup and delivery in Karachi, progress updates on WhatsApp, and a final quality check before dispatch. Our studio is open Monday to Saturday, 11:00 AM to 9:00 PM.
+              From our studio in Mahmoodabad, Karachi, we serve clients across DHA, PECHS Block 6, Falcon Complex, Clifton, Gulshan-e-Iqbal and North Nazimabad — and ship stitched orders worldwide to the USA, UK, Canada, UAE and Australia. Every order includes home pickup and delivery in Karachi, progress updates on WhatsApp, and a final quality check before dispatch. Our studio is open Monday to Saturday, 10:00 AM to 8:00 PM.
             </p>
             
             <div className="space-y-4 mb-8">
