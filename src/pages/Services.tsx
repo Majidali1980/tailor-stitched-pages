@@ -335,7 +335,7 @@ const Services = () => {
               </a>
               <span className="flex items-center justify-center gap-2">
                 <Clock className="h-4 w-4 text-gold shrink-0" aria-hidden="true" />
-                Mon – Sat, 11:00 AM – 9:00 PM
+                Mon – Sat, 10:00 AM – 8:00 PM
               </span>
             </address>
           </div>
