@@ -23,7 +23,7 @@ const ContactPage = () => {
       "latitude": "24.8607",
       "longitude": "67.0011"
     },
-    "openingHours": "Mo-Su 09:00-21:00",
+    "openingHours": "Mo-Sa 10:00-20:00",
     "priceRange": "$$"
   };
 
