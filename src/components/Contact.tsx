@@ -167,7 +167,7 @@ const Contact = () => {
                 
                 <div>
                   <h4 className="text-lg font-playfair font-semibold text-white mb-2">Working Hours</h4>
-                  <p className="font-montserrat text-gray-300">Monday - Saturday: 11:00 AM - 9:00 PM</p>
+                  <p className="font-montserrat text-gray-300">Monday - Saturday: 10:00 AM - 8:00 PM</p>
                   <p className="font-montserrat text-gray-300">Closed on Sunday</p>
                 </div>
 
