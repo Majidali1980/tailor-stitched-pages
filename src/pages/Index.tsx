@@ -131,8 +131,8 @@ const Index = () => {
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "11:00",
-      "closes": "21:00"
+      "opens": "10:00",
+      "closes": "20:00"
     }],
     "priceRange": "$$",
     "image": "https://matailor.lovable.app/logo.png",
