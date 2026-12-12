@@ -2,8 +2,8 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
-import { lazy, Suspense } from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { lazy, Suspense, useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 import BottomNav from "./components/BottomNav";
@@ -46,7 +46,6 @@ const BlogTaxonomy = lazy(() => import("./pages/BlogTaxonomy"));
 const SpecialDiscountOffers = lazy(() => import("./pages/SpecialDiscountOffers"));
 const SpecialDiscountOfferDetail = lazy(() => import("./pages/SpecialDiscountOfferDetail"));
 const DigitalServices = lazy(() => import("./pages/DigitalServices"));
-const SocialMediaContentCreator = lazy(() => import("./pages/SocialMediaContentCreator"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Admin = lazy(() => import("./pages/Admin"));
 const AdminLogin = lazy(() => import("./pages/admin/Login"));
@@ -66,6 +65,13 @@ const PageLoader = () => (
     <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-primary" />
   </div>
 );
+
+
+// Content-creator service page lives on Cloudflare Pages, not Lovable.
+const ExternalRedirect = ({ to }: { to: string }) => {
+  useEffect(() => { window.location.replace(to); }, [to]);
+  return <PageLoader />;
+};
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
@@ -118,8 +124,8 @@ const App = () => (
               <Route path="/special-discount-offers" element={<SpecialDiscountOffers />} />
               <Route path="/special-discount-offers/:slug" element={<SpecialDiscountOfferDetail />} />
               <Route path="/digital-services" element={<DigitalServices />} />
-              <Route path="/social-media-content-creator" element={<SocialMediaContentCreator />} />
-              <Route path="/scarf-abaya-post-design" element={<Navigate to="/social-media-content-creator" replace />} />
+              <Route path="/social-media-content-creator" element={<ExternalRedirect to="https://ma-content-creator.pages.dev/" />} />
+              <Route path="/scarf-abaya-post-design" element={<ExternalRedirect to="https://ma-content-creator.pages.dev/" />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </main>
