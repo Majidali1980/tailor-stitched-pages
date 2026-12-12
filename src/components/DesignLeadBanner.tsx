@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { X } from 'lucide-react';
 
 declare global {
@@ -63,13 +63,13 @@ const DesignLeadBanner = () => {
   return (
     <div className="fixed top-16 lg:top-[7.5rem] left-0 right-0 z-40 bg-gold text-black">
       <div className="container mx-auto px-4 h-9 flex items-center justify-center gap-2">
-        <Link
-          to="/social-media-content-creator"
+        <a
+          href="https://ma-content-creator.pages.dev/"
           onClick={() => gaEvent('design_banner_click', { page_path: path })}
           className="text-xs sm:text-sm font-semibold text-center truncate hover:underline"
         >
           Need reels & posts for your brand? We create social media content →
-        </Link>
+        </a>
         <button
           type="button"
           onClick={dismiss}
