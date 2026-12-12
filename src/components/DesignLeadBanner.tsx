@@ -17,7 +17,7 @@ const gaEvent = (name: string, params?: Record<string, unknown>) => {
 };
 
 /**
- * Lead banner for the scarf & abaya post-design service, plus GA4
+ * Lead banner for the reels & social media content service, plus GA4
  * WhatsApp click tracking. Rendered once in App inside BrowserRouter.
  * The navbars are fixed (TopNavbar h-16, MainNavbar top-16 h-14 on lg),
  * so the banner is a slim fixed strip directly below them.
@@ -47,7 +47,7 @@ const DesignLeadBanner = () => {
   }, []);
 
   const path = location.pathname;
-  if (dismissed || path === '/scarf-abaya-post-design' || path.startsWith('/admin')) {
+  if (dismissed || path === '/social-media-content-creator' || path.startsWith('/admin')) {
     return null;
   }
 
@@ -64,11 +64,11 @@ const DesignLeadBanner = () => {
     <div className="fixed top-16 lg:top-[7.5rem] left-0 right-0 z-40 bg-gold text-black">
       <div className="container mx-auto px-4 h-9 flex items-center justify-center gap-2">
         <Link
-          to="/scarf-abaya-post-design"
+          to="/social-media-content-creator"
           onClick={() => gaEvent('design_banner_click', { page_path: path })}
           className="text-xs sm:text-sm font-semibold text-center truncate hover:underline"
         >
-          Scarf or abaya brand? We design your social media posts →
+          Need reels & posts for your brand? We create social media content →
         </Link>
         <button
           type="button"
