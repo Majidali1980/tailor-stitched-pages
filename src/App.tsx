@@ -45,6 +45,7 @@ const BlogTaxonomy = lazy(() => import("./pages/BlogTaxonomy"));
 const SpecialDiscountOffers = lazy(() => import("./pages/SpecialDiscountOffers"));
 const SpecialDiscountOfferDetail = lazy(() => import("./pages/SpecialDiscountOfferDetail"));
 const DigitalServices = lazy(() => import("./pages/DigitalServices"));
+const ScarfAbayaPostDesign = lazy(() => import("./pages/ScarfAbayaPostDesign"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Admin = lazy(() => import("./pages/Admin"));
 const AdminLogin = lazy(() => import("./pages/admin/Login"));
@@ -115,6 +116,7 @@ const App = () => (
               <Route path="/special-discount-offers" element={<SpecialDiscountOffers />} />
               <Route path="/special-discount-offers/:slug" element={<SpecialDiscountOfferDetail />} />
               <Route path="/digital-services" element={<DigitalServices />} />
+              <Route path="/scarf-abaya-post-design" element={<ScarfAbayaPostDesign />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </main>
