@@ -10,6 +10,7 @@ import BottomNav from "./components/BottomNav";
 import TailorAssistant from "./components/TailorAssistant";
 import Breadcrumbs from "./components/Breadcrumbs";
 import MetaPixelTracker from "./components/MetaPixelTracker";
+import DesignLeadBanner from "./components/DesignLeadBanner";
 import Index from "./pages/Index";
 
 
@@ -74,6 +75,7 @@ const App = () => (
       <TailorAssistant />
       <BrowserRouter>
         <MetaPixelTracker />
+        <DesignLeadBanner />
         <Suspense fallback={<PageLoader />}>
           <Breadcrumbs />
           <main>
