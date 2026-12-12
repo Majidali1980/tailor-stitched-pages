@@ -2,7 +2,7 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { lazy, Suspense } from "react";
 import { Helmet } from "react-helmet-async";
 import WhatsAppFloat from "./components/WhatsAppFloat";
@@ -46,7 +46,7 @@ const BlogTaxonomy = lazy(() => import("./pages/BlogTaxonomy"));
 const SpecialDiscountOffers = lazy(() => import("./pages/SpecialDiscountOffers"));
 const SpecialDiscountOfferDetail = lazy(() => import("./pages/SpecialDiscountOfferDetail"));
 const DigitalServices = lazy(() => import("./pages/DigitalServices"));
-const ScarfAbayaPostDesign = lazy(() => import("./pages/ScarfAbayaPostDesign"));
+const SocialMediaContentCreator = lazy(() => import("./pages/SocialMediaContentCreator"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Admin = lazy(() => import("./pages/Admin"));
 const AdminLogin = lazy(() => import("./pages/admin/Login"));
@@ -118,7 +118,8 @@ const App = () => (
               <Route path="/special-discount-offers" element={<SpecialDiscountOffers />} />
               <Route path="/special-discount-offers/:slug" element={<SpecialDiscountOfferDetail />} />
               <Route path="/digital-services" element={<DigitalServices />} />
-              <Route path="/scarf-abaya-post-design" element={<ScarfAbayaPostDesign />} />
+              <Route path="/social-media-content-creator" element={<SocialMediaContentCreator />} />
+              <Route path="/scarf-abaya-post-design" element={<Navigate to="/social-media-content-creator" replace />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </main>
